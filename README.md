@@ -93,6 +93,4 @@ python3 -m pip install dist/*.whl
 
 ## Демонстрация (asciinema)
 
-Ниже будет запись игрового процесса (от запуска до победы):
-
-(asciinema)
+https://asciinema.org/connect/9e88cc6c-2d0f-427f-89b6-069835064520
